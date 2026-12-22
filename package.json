@@ -1,0 +1,12 @@
+{
+  "name": "pf1-additional-roll-data",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test --test-isolation=none tests/*.test.mjs v12/tests/*.test.mjs",
+    "check": "node --check pf1-additional-roll-data.mjs && node --check v12/pf1-additional-roll-data.mjs",
+    "build": "powershell -NoProfile -File tools/build.ps1 -Target all",
+    "build:v11": "powershell -NoProfile -File tools/build.ps1 -Target v11",
+    "build:v12": "powershell -NoProfile -File tools/build.ps1 -Target v12"
+  }
+}
