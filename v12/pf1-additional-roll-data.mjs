@@ -1,4 +1,4 @@
-// PF1 Additional Roll Data - PF1 v12 / Foundry v14
+// PF1 Additional Roll Data — PF1 v12 / Foundry v14
 // Provides @target.*, @selected.*, and @preceding.* roll data.
 
 const MODULE_ID = "pf1-additional-roll-data";
