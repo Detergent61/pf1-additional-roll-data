@@ -1,5 +1,15 @@
 # PF1 Additional Roll Data
 
+## Project versions
+
+| System | Source | Version |
+| --- | --- | --- |
+| PF1 v11 | repository root | 1.3.2 |
+| PF1 v12 | `v12/` | 2.0.0-alpha.1 |
+
+The versioned distributions are in `dist/`. Pre-release versions are marked `alpha`.
+
+
 Adds target HP, selected token HP, distances, and cumulative preceding damage to Pathfinder 1e roll formulas.
 
 ## Release lines
