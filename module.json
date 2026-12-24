@@ -24,10 +24,12 @@
   ],
   "authors": [
     {
-      "name": "Your Name",
+      "name": "Detergent",
       "flags": {}
     }
   ],
-  "manifest": "",
-  "flags": {}
+  "manifest": "https://raw.githubusercontent.com/Detergent61/pf1-additional-roll-data/main/dist/pf1-v11/module.json",
+  "flags": {},
+  "url": "https://github.com/Detergent61/pf1-additional-roll-data",
+  "download": "https://github.com/Detergent61/pf1-additional-roll-data/releases/download/v1.3.2/pf1-additional-roll-data-1.3.2-pf1-v11-foundry.zip"
 }
